@@ -10,7 +10,7 @@ a) Vào **Dịch vụ định vị> Dịch vụ hệ thống** (Location Service
 - **Apple Ads dựa trên vị trí** (Location-based Apple Ads): gạt sang chế độ tắt
 - Bạn cũng có thể xem qua và tắt một số thứ khác như phần **Cải tiến sản phẩm** bên dưới.
 
-b) Vào **Phân tích** (Analytics):
+b) Phần này thực chất không liên quan quảng cáo mà là để giúp Apple tìm lỗi và sửa, nhờ vậy có khi Apple sẽ cải thiện firmware sau tốt hơn. Chỉ nên làm nếu bạn thật sự hiểu và không muốn thiết bị của mình gửi dữ liệu sửa lỗi này. Vào **Phân tích** (Analytics):
 - **Chia sẻ Phân tích iPad** (Share iPad Analytics): gạt sang chế độ tắt 
 - **Chia sẻ Phân tích iCloud** (Share iCloud Analytics): gạt sang chế độ tắt
 
