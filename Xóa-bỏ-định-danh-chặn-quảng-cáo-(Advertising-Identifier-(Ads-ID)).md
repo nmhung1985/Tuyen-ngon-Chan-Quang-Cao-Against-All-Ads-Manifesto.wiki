@@ -16,7 +16,7 @@ b) Vào **Phân tích** (Analytics):
 
 c) Vào **Quảng cáo** (Advertising):
 - **Giới hạn theo dõi quảng cáo** (Limit Ad Tracking): gạt sang chế độ _**bật**_. (Cái này là cách chơi chữ khá láu cá, phủ định nghịch đảo. Bình thường ví dụ chỉ để mô tả "Theo dõi" thì người ta biết rằng Bật là _Theo dõi_, Tắt là _Không theo dõi_. Nhưng ở đây lại dùng cụm từ có nghĩa phủ định mà lại không dùng từ "Không (No)" nên dễ khiến người dùng loay hoay Bật hay Tắt mới thật sự là giới hạn lại, không theo dõi nữa?!)
-- Bạn chạm tiếp vào **Đặt lại mã định danh quảng cáo...** (Reset Advertising Identifier...), máy sẽ hiện thêm một thông báo để bạn chạm vào xác nhận lần cuối trước khi xóa định danh quảng cáo.
+- **Đặt lại mã định danh quảng cáo...** (Reset Advertising Identifier...): bạn chạm vào, máy sẽ hiện thêm một thông báo để bạn chạm vào tiếp để xác nhận lần cuối trước khi xóa định danh quảng cáo.
 - **QUAN TRỌNG**: Có thể bạn phải làm thao tác 2c) này vài lần, vì Apple có thể sẽ tự động gạt về chế độ tắt! Hãy thử bằng cách khởi động lại và vào lại phần cài đặt này để kiểm tra.
 
 3) Vào lại My TUNE Device và kiểm tra phần Advertising Identifier (IFA). Nếu dòng thông báo là:
